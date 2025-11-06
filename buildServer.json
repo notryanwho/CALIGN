@@ -12,7 +12,8 @@
 	"argv": [
 		"/opt/homebrew/bin/xcode-build-server"
 	],
-	"workspace": "/Users/ryanwu/calign/Calign/Calign.xcodeproj/project.xcworkspace",
+	"workspace": "/Users/ryanwu/calign/CALIGN/Calign.xcodeproj/project.xcworkspace",
 	"build_root": "/Users/ryanwu/Library/Developer/Xcode/DerivedData/Calign-cwqnykcrdycdmhbvswhiykkiupgy",
-	"kind": "xcode"
+	"kind": "xcode",
+	"scheme": "Calign"
 }
